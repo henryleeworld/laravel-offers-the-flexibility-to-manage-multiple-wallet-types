@@ -3,9 +3,9 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
-use ToneflixCode\LaravelPayPocket\Exceptions\InsufficientBalanceException;
-use ToneflixCode\LaravelPayPocket\Facades\LaravelPayPocket;
-use ToneflixCode\LaravelPayPocket\Traits\GetWallets;
+use Toneflix\LaravelPayPocket\Exceptions\InsufficientBalanceException;
+use Toneflix\LaravelPayPocket\Facades\LaravelPayPocket;
+use Toneflix\LaravelPayPocket\Traits\GetWallets;
 
 class OrderController extends Controller
 {

@@ -4,12 +4,12 @@ namespace App\Http\Controllers;
 
 use App\Models\User;
 use Illuminate\Http\Request;
-use ToneflixCode\LaravelPayPocket\Facades\LaravelPayPocket;
+use Toneflix\LaravelPayPocket\Facades\LaravelPayPocket;
 
 class BalanceController extends Controller
 {
     /**
-     *  Increase User's Wallet Balance
+     *  Increase user's wallet balance
      */
     public function deposit(Request $request)
     {

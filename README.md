@@ -1,6 +1,6 @@
-# Laravel 12 提供管理多種錢包類型的彈性
+# Laravel 13 提供管理多種錢包類型的彈性
 
-引入 toneflix-code 的 laravel-pay-pocket 套件來擴增提供管理多種錢包類型的彈性，市場上提供多種類型的電子錢包，如線上服務（如手機應用和網站）或專屬的行動設備。需要注意的是，有些錢包比較不常見，它們的普及程度可能較低。
+引入 toneflix 的 laravel-pay-pocket 套件來擴增提供管理多種錢包類型的彈性，市場上提供多種類型的電子錢包，如線上服務（如手機應用和網站）或專屬的行動設備。需要注意的是，有些錢包比較不常見，它們的普及程度可能較低。
 
 ## 使用方式
 - 把整個專案複製一份到你的電腦裡，這裡指的「內容」不是只有檔案，而是指所有整個專案的歷史紀錄、分支、標籤等內容都會複製一份下來。
@@ -16,9 +16,9 @@ $ composer install
 ```sh
 $ php artisan key:generate
 ```
-- 執行 __Artisan__ 指令的 __migrate__ 來執行所有未完成的遷移，並執行資料庫填充（如果要測試的話）。
+- 執行 __Artisan__ 指令的 __migrate__ 來執行所有未完成的遷移。
 ```sh
-$ php artisan migrate --seed
+$ php artisan migrate
 ```
 - 執行安裝 Vite 和 Laravel 擴充套件引用的依賴項目。
 ```sh
@@ -34,5 +34,5 @@ $ npm run build
 ----
 
 ## 畫面截圖
-![](https://i.imgur.com/CnIG2QU.gif)
+![](https://i.imgur.com/zrm6cUj.gif)
 > 確認錢包餘額足夠支付購買金額
